@@ -1,0 +1,34 @@
+{
+  "tu_main": {
+    "manifest": "manifests/tu_main.jsonl",
+    "tasks": 600
+  },
+  "modern_main": {
+    "manifest": "manifests/modern_main.jsonl",
+    "tasks": 50
+  },
+  "placement": {
+    "manifest": "manifests/placement.jsonl",
+    "tasks": 300
+  },
+  "feature_degradation": {
+    "manifest": "manifests/feature_degradation.jsonl",
+    "tasks": 560
+  },
+  "ablations": {
+    "manifest": "manifests/ablations.jsonl",
+    "tasks": 540
+  },
+  "convergence": {
+    "manifest": "manifests/convergence.jsonl",
+    "tasks": 80
+  },
+  "perturbation": {
+    "manifest": "manifests/perturbation.jsonl",
+    "tasks": 200
+  },
+  "efficiency": {
+    "manifest": "manifests/efficiency.jsonl",
+    "tasks": 24
+  }
+}

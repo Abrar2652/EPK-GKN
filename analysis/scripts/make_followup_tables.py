@@ -1,0 +1,287 @@
+#!/usr/bin/env python3
+"""Tables and statistics for the follow-up runs (replication, allocation scope, path rule, placement).
+
+    python analysis/scripts/make_followup_tables.py --records analysis/records/followup --campaign <audit_out>/headline_pairs.json --out <dir>
+
+REDDIT-BINARY: the paired unit is the outer fold; differences are averaged over training seeds
+inside a fold before the corrected-t interval is formed. ZINC: the paired unit is the seed.
+"""
+from __future__ import annotations
+import argparse, json
+from collections import defaultdict
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
+import numpy as np
+from scipy.stats import t as student_t
+
+DATASETS = ["REDDIT-BINARY", "ZINC"]
+
+
+def rnd(v, d=1):
+    return Decimal(repr(round(float(v), 9))).quantize(Decimal(1).scaleb(-d), rounding=ROUND_HALF_UP)
+
+
+def sgn(v, d=1):
+    r = rnd(v, d)
+    return (f"{r:+f}" if r != 0 else f"{abs(r):+f}").replace("-", "$-$")
+
+
+def corrected(d, k=10):
+    x = np.asarray(d, float); n = len(x)
+    mean, s = float(x.mean()), float(x.std(ddof=1))
+    se = float(np.sqrt((1.0 / n + 1.0 / (k - 1)) * s * s))
+    crit = float(student_t.ppf(0.975, n - 1))
+    p = float(2 * student_t.sf(abs(mean / se), n - 1)) if se > 0 else (0.0 if mean else 1.0)
+    return mean, mean - crit * se, mean + crit * se, p
+
+
+def bootstrap(d, n_boot=10000, seed=0):
+    x = np.asarray(d, float); rng = np.random.default_rng(seed)
+    means = np.empty(n_boot)
+    for i in range(n_boot):
+        means[i] = rng.choice(x, size=len(x), replace=True).mean()
+    lo, hi = np.quantile(means, [0.025, 0.975])
+    return float(x.mean()), float(lo), float(hi)
+
+
+def wtl(d):
+    d = np.asarray(d, float)
+    return f"{int((d > 1e-12).sum())}/{int((np.abs(d) <= 1e-12).sum())}/{int((d < -1e-12).sum())}"
+
+
+class Runs:
+    def __init__(self, recdir: Path):
+        self.r = defaultdict(dict)
+        self.meta = {}
+        for p in sorted(recdir.glob("*.json")):
+            d = json.loads(p.read_text())
+            k = (d["dataset"], d["source"], d["arm"], d["path"], d["alloc"])
+            self.r[k][(int(d["fold"]), int(d["seed"]))] = d
+        self.n = sum(len(v) for v in self.r.values())
+
+    def units(self, key, seeds=None):
+        """Per-unit scores: REDDIT -> fold means over seeds; ZINC -> per seed."""
+        runs = self.r[key]
+        ds = key[0]
+        if ds == "ZINC":
+            return {s: runs[(0, s)]["test_metric"] for (f, s) in sorted(runs) if seeds is None or s in seeds}
+        out = defaultdict(list)
+        for (f, s), d in sorted(runs.items()):
+            if seeds is None or s in seeds:
+                out[f].append(d["test_metric"])
+        return {f: float(np.mean(v)) for f, v in out.items()}
+
+    def paired(self, a, b, seeds=None):
+        """Improvement of a over b (positive favors a), paired at the (fold, seed) level then averaged within unit."""
+        ra, rb = self.r[a], self.r[b]
+        ds = a[0]
+        keys = sorted(k for k in ra if k in rb and (seeds is None or k[1] in seeds))
+        per = defaultdict(list)
+        for (f, s) in keys:
+            d = ra[(f, s)]["test_metric"] - rb[(f, s)]["test_metric"]
+            if ds == "ZINC":
+                d = -d
+            per[s if ds == "ZINC" else f].append(d)
+        u = np.asarray([np.mean(per[k]) for k in sorted(per)])
+        if ds == "ZINC":
+            m, lo, hi = bootstrap(u); p = None
+        else:
+            m, lo, hi, p = corrected(u)
+        return {"mean": m, "ci": [lo, hi], "p": p, "wtl": wtl(u), "units": u.tolist(), "n_units": len(u), "n_runs": len(keys)}
+
+    def score(self, key, seeds=None):
+        u = np.asarray(list(self.units(key, seeds).values()))
+        runs = [d for (f, s), d in self.r[key].items() if seeds is None or s in seeds]
+        return {"mean": float(u.mean()), "sd": float(u.std(ddof=1)), "n_units": len(u), "n_runs": len(runs),
+                "params": int(round(np.mean([d["param_count"] for d in runs]))), "feature_dim": int(runs[0]["feature_dim"]),
+                "width": int(round(np.mean([sum(d["channels"].values()) for d in runs])))}
+
+
+def fmt_score(ds, s):
+    if ds == "ZINC":
+        return f"{rnd(s['mean'], 3)}$\\pm${rnd(s['sd'], 3)}"
+    return f"{rnd(100 * s['mean'])}$\\pm${rnd(100 * s['sd'])}"
+
+
+def fmt_eff(ds, e):
+    if ds == "ZINC":
+        return f"{sgn(e['mean'], 3)} [{sgn(e['ci'][0], 3)}, {sgn(e['ci'][1], 3)}]"
+    return f"{sgn(100 * e['mean'])} [{sgn(100 * e['ci'][0])}, {sgn(100 * e['ci'][1])}]"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--records", required=True); ap.add_argument("--campaign", required=True); ap.add_argument("--out", required=True)
+    a = ap.parse_args()
+    out = Path(a.out); (out / "tables").mkdir(parents=True, exist_ok=True)
+    R = Runs(Path(a.records))
+    camp = json.loads(Path(a.campaign).read_text())
+    stats = {"records": R.n}
+    hdr = "% Generated by analysis/scripts/make_followup_tables.py from analysis/records/followup/*.json. Do not edit by hand.\n"
+
+    # ---------------------------------------------------------------- Table: replication, allocation scope, path rule
+    rows = [("Archived campaign records", None, None, None),
+            ("Retrained from the archived feature vectors", "campaign_cache", "rep", "collection"),
+            ("Shared feature tensor, collection-wide allocation", "master", "rep", "collection"),
+            ("Shared feature tensor, training-only allocation", "master", "rep", "train"),
+            ("Tie-averaged paths, training-only allocation", "master", "tie", "train")]
+    body = ["\\begin{table}[t]", "\\centering", "\\footnotesize",
+            "\\caption{The enrichment effect under replication, training-only template allocation, and a relabeling-invariant path rule.}\\label{tab:stability}",
+            "\\setlength{\\tabcolsep}{3.5pt}", "\\resizebox{\\linewidth}{!}{%", "\\begin{tabular}{llcccc}", "\\toprule",
+            "Dataset & Protocol & Runs per model & HSP & EPK & Paired gain [95\\% interval] (W/T/L) \\\\", "\\midrule"]
+    stats["stability"] = {}
+    for ds in DATASETS:
+        first = True
+        for name, source, path, alloc in rows:
+            if source is None:
+                c = camp[ds]
+                hsp = np.asarray([r["hsp"] for r in c["rows"]]); epk = np.asarray([r["epk"] for r in c["rows"]])
+                sh = {"mean": float(hsp.mean()), "sd": float(hsp.std(ddof=1))}; se = {"mean": float(epk.mean()), "sd": float(epk.std(ddof=1))}
+                e = {"mean": c["mean"], "ci": c["ci"], "wtl": c["wtl"]}; nruns = len(hsp)
+            else:
+                seeds = [0] if (ds == "REDDIT-BINARY" and source == "campaign_cache") else None
+                ka, kb = (ds, source, "full_pos", path, alloc), (ds, source, "raw", path, alloc)
+                if ka not in R.r or kb not in R.r:
+                    continue
+                sh, se, e = R.score(kb, seeds), R.score(ka, seeds), R.paired(ka, kb, seeds); nruns = se["n_runs"]
+            stats["stability"].setdefault(ds, {})[name] = {"hsp": sh, "epk": se, "effect": e}
+            body.append(f"{('REDDIT-B' if ds != 'ZINC' else 'ZINC') if first else ''} & {name} & {nruns} & {fmt_score(ds, sh)} & {fmt_score(ds, se)} & {fmt_eff(ds, e)} ({e['wtl']}) \\\\")
+            first = False
+        if ds != DATASETS[-1]:
+            body.append("\\addlinespace[3pt]")
+    body += ["\\bottomrule", "\\end{tabular}}",
+             "\\tabnote{REDDIT-BINARY: accuracy (\\%), mean $\\pm$ sample standard deviation over ten outer folds (fold means when three training seeds are used); the gain is EPK$-$HSP with the approximate corrected-$t$ interval. ZINC: test MAE over five seeds on the fixed split; the gain is HSP$-$EPK with a seed bootstrap. W/T/L counts folds or seeds. Rows 2--5 were run on RTX A5000 GPUs; row 1 on RTX 8000 GPUs. Rows 1--3 allocate templates from the path counts of the whole collection, rows 4--5 from training graphs only. Rows 1--4 use one backend-selected shortest path per ordered pair; row 5 averages over all tied shortest paths.}",
+             "\\end{table}"]
+    (out / "tables" / "stability.tex").write_text(hdr + "\n".join(body) + "\n")
+
+    # ---------------------------------------------------------------- Table: placement follow-up
+    arms = [("raw", "rep", "Raw $X$", "Position"),
+            ("raw_gpool", "rep", "Raw $X$ + global mean of $F$", "Position (raw) + graph mean"),
+            ("full_len", "rep", "Default lift $F$", "Length sum"),
+            ("full_len_pm", "rep", "Default lift $F$", "Length sum, widened"),
+            ("full_meanrep", "rep", "Default lift $F$", "Block mean repeated"),
+            ("full_shuf_graph", "rep", "Default lift $F$", "Position, scrambled per graph"),
+            ("full_shuf_shared", "rep", "Default lift $F$", "Position, one fixed permutation"),
+            ("prop_pos", "rep", "$[X,\\Ah X,\\Ah^2X]$", "Position"),
+            ("struct_pos", "rep", "$[X,S]$", "Position"),
+            ("full_pos", "rep", "Default lift $F$", "Position"),
+            ("raw", "tie", "Raw $X$", "Position"),
+            ("full_len", "tie", "Default lift $F$", "Length sum"),
+            ("full_pos", "tie", "Default lift $F$", "Position")]
+    body = ["\\begin{table}[t]", "\\centering", "\\footnotesize",
+            "\\caption{Follow-up placement study with training-only allocation: which signal, pooled how, with how many parameters, under which path rule.}\\label{tab:followup}",
+            "\\setlength{\\tabcolsep}{3pt}", "\\resizebox{\\linewidth}{!}{%", "\\begin{tabular}{lllrcrc}", "\\toprule",
+            " & & & \\multicolumn{2}{c}{REDDIT-BINARY (accuracy, \\%)} & \\multicolumn{2}{c}{ZINC (MAE)} \\\\",
+            "\\cmidrule(lr){4-5}\\cmidrule(lr){6-7}",
+            "Path rule & Node signal & Pooling within a length & Params & Score & Params & Score \\\\", "\\midrule"]
+    stats["followup"] = {ds: {} for ds in DATASETS}
+    last_rule = None
+    for arm, path, sig, pool in arms:
+        cells = []
+        for ds in DATASETS:
+            k = (ds, "master", arm, path, "train")
+            if k not in R.r:
+                cells += ["--", "--"]; continue
+            s = R.score(k); stats["followup"][ds][f"{arm}|{path}"] = s
+            cells += [f"{s['params']:,}".replace(",", "{,}"), fmt_score(ds, s)]
+        rule = "One representative" if path == "rep" else "Tie-averaged"
+        if last_rule is not None and rule != last_rule:
+            body.append("\\midrule")
+        body.append(f"{rule if rule != last_rule else ''} & {sig} & {pool} & " + " & ".join(cells) + " \\\\")
+        last_rule = rule
+    body += ["\\bottomrule", "\\end{tabular}}",
+             "\\tabnote{REDDIT-BINARY: ten outer folds $\\times$ three training seeds, mean $\\pm$ sample standard deviation of the ten fold means. ZINC: five seeds on the fixed split. All arms share the split, cutoff, graph normalization, optimizer grid, and early stopping of the headline suites, and allocate templates from training graphs only. Params is the trainable parameter count of the selected model, including templates and head. ``Widened'' raises the template budget until the length-sum model matches the parameter count of the positional model. ``Block mean repeated'' keeps the positional tensor shape but replaces every column of a length block by the block mean.}",
+             "\\end{table}"]
+    (out / "tables" / "followup.tex").write_text(hdr + "\n".join(body) + "\n")
+
+    # ---------------------------------------------------------------- Table: paired contrasts
+    contrasts = [("Enrichment: positional $F$ vs.\\ raw", "full_pos", "raw", "rep"),
+                 ("Global mean of $F$ appended vs.\\ raw", "raw_gpool", "raw", "rep"),
+                 ("Length sum of $F$ vs.\\ raw", "full_len", "raw", "rep"),
+                 ("Position vs.\\ length sum", "full_pos", "full_len", "rep"),
+                 ("Position vs.\\ widened length sum", "full_pos", "full_len_pm", "rep"),
+                 ("Position vs.\\ block mean repeated", "full_pos", "full_meanrep", "rep"),
+                 ("Position vs.\\ per-graph scramble", "full_pos", "full_shuf_graph", "rep"),
+                 ("Position vs.\\ one fixed permutation", "full_pos", "full_shuf_shared", "rep"),
+                 ("Propagated channels only vs.\\ raw", "prop_pos", "raw", "rep"),
+                 ("Structural channels only vs.\\ raw", "struct_pos", "raw", "rep"),
+                 ("Default lift vs.\\ propagated only", "full_pos", "prop_pos", "rep"),
+                 ("Default lift vs.\\ structural only", "full_pos", "struct_pos", "rep"),
+                 ("Tie-averaged: positional $F$ vs.\\ raw", "full_pos", "raw", "tie"),
+                 ("Tie-averaged: position vs.\\ length sum", "full_pos", "full_len", "tie"),
+                 ("Positional $F$: tie-averaged vs.\\ representative", ("full_pos", "tie"), ("full_pos", "rep"), None),
+                 ("Raw: tie-averaged vs.\\ representative", ("raw", "tie"), ("raw", "rep"), None)]
+    body = ["\\begin{table}[t]", "\\centering", "\\footnotesize",
+            "\\caption{Paired contrasts from the follow-up study; a positive value favors the first-named arm.}\\label{tab:contrasts}",
+            "\\setlength{\\tabcolsep}{4pt}", "\\resizebox{\\linewidth}{!}{%", "\\begin{tabular}{lcc}", "\\toprule",
+            "Contrast & REDDIT-BINARY (points) & ZINC (MAE reduction) \\\\", "\\midrule"]
+    stats["contrasts"] = {ds: {} for ds in DATASETS}
+    for name, a1, b1, path in contrasts:
+        cells = []
+        for ds in DATASETS:
+            if path is None:
+                ka, kb = (ds, "master", a1[0], a1[1], "train"), (ds, "master", b1[0], b1[1], "train")
+                tag = f"{a1[0]}|{a1[1]} - {b1[0]}|{b1[1]}"
+            else:
+                ka, kb = (ds, "master", a1, path, "train"), (ds, "master", b1, path, "train")
+                tag = f"{a1} - {b1} | {path}"
+            if ka not in R.r or kb not in R.r:
+                cells.append("--"); continue
+            e = R.paired(ka, kb); stats["contrasts"][ds][tag] = e
+            cells.append(f"{fmt_eff(ds, e)} ({e['wtl']})")
+        if name.startswith("Tie-averaged: positional"):
+            body.append("\\midrule")
+        body.append(f"{name} & " + " & ".join(cells) + " \\\\")
+    body += ["\\bottomrule", "\\end{tabular}}",
+             "\\tabnote{REDDIT-BINARY: mean accuracy difference over ten folds (each fold difference is the mean over three seeds), approximate corrected-$t$ 95\\% interval, and W/T/L over folds. ZINC: mean MAE reduction over five seeds, seed-bootstrap 95\\% interval, and W/T/L over seeds. Intervals are for individual contrasts and are not multiplicity adjusted. The two datasets were chosen for this study because they carried the largest enrichment effects in the earlier suites, so the first row is confirmatory only in the sense of a replication under a changed protocol.}",
+             "\\end{table}"]
+    (out / "tables" / "contrasts.tex").write_text(hdr + "\n".join(body) + "\n")
+
+    # ---------------------------------------------------------------- Table: individual observations for the two central contrasts
+    body = ["\\begin{table}[t]", "\\centering", "\\small",
+            "\\caption{Individual paired observations for the central contrasts of the follow-up study.}\\label{tab:followup-pairs}",
+            "\\setlength{\\tabcolsep}{4pt}", "\\resizebox{\\linewidth}{!}{%", "\\begin{tabular}{l" + "c" * 10 + "}", "\\toprule"]
+    red = {n: R.paired(("REDDIT-BINARY", "master", x, "rep", "train"), ("REDDIT-BINARY", "master", y, "rep", "train"))
+           for n, x, y in [("Positional $F$ $-$ raw", "full_pos", "raw"), ("Position $-$ length sum", "full_pos", "full_len"),
+                           ("Position $-$ widened length sum", "full_pos", "full_len_pm"), ("Position $-$ block mean repeated", "full_pos", "full_meanrep")]
+           if ("REDDIT-BINARY", "master", x, "rep", "train") in R.r and ("REDDIT-BINARY", "master", y, "rep", "train") in R.r}
+    body += ["REDDIT-BINARY, fold & " + " & ".join(str(i) for i in range(10)) + " \\\\", "\\midrule"]
+    for n, e in red.items():
+        if e["n_units"] == 10:
+            body.append(f"{n} & " + " & ".join(sgn(100 * u) for u in e["units"]) + " \\\\")
+    body += ["\\midrule", "ZINC, seed & " + " & ".join(str(i) for i in range(5)) + " & & & & & \\\\", "\\midrule"]
+    for n, x, y in [("Positional $F$ $-$ raw", "full_pos", "raw"), ("Position $-$ length sum", "full_pos", "full_len"),
+                    ("Position $-$ widened length sum", "full_pos", "full_len_pm"), ("Position $-$ block mean repeated", "full_pos", "full_meanrep")]:
+        ka, kb = ("ZINC", "master", x, "rep", "train"), ("ZINC", "master", y, "rep", "train")
+        if ka in R.r and kb in R.r:
+            e = R.paired(ka, kb)
+            if e["n_units"] == 5:
+                body.append(f"{n} & " + " & ".join(sgn(u, 3) for u in e["units"]) + " & & & & & \\\\")
+    body += ["\\bottomrule", "\\end{tabular}}",
+             "\\tabnote{REDDIT-BINARY entries are accuracy differences in points, averaged over three training seeds within each outer fold. ZINC entries are MAE reductions per training seed. All arms use one representative path per pair and training-only allocation.}",
+             "\\end{table}"]
+    (out / "tables" / "followup_pairs.tex").write_text(hdr + "\n".join(body) + "\n")
+
+    # ---------------------------------------------------------------- replication detail: fold-wise agreement with the archived records
+    rep = {}
+    for ds in DATASETS:
+        ent = {}
+        for arm, col in (("raw", "hsp"), ("full_pos", "epk")):
+            k = (ds, "campaign_cache", arm, "rep", "collection")
+            if k not in R.r:
+                continue
+            rows_c = camp[ds]["rows"]
+            new = [R.r[k][(r.get("fold", 0), r.get("seed", 0))]["test_metric"] for r in rows_c if (r.get("fold", 0), r.get("seed", 0)) in R.r[k]]
+            old = [r[col] for r in rows_c][:len(new)]
+            hp_same = sum(R.r[k][(r.get("fold", 0), r.get("seed", 0))]["best_hp"] == r[f"{col}_hp"] for r in rows_c if (r.get("fold", 0), r.get("seed", 0)) in R.r[k])
+            ent[col] = {"archived": old, "retrained": new, "max_abs_diff": float(np.max(np.abs(np.asarray(old) - np.asarray(new)))) if new else None,
+                        "mean_archived": float(np.mean(old)) if new else None, "mean_retrained": float(np.mean(new)) if new else None,
+                        "same_selected_hp": int(hp_same), "n": len(new)}
+        rep[ds] = ent
+    stats["replication_detail"] = rep
+    (out / "followup_stats.json").write_text(json.dumps(stats, indent=1, sort_keys=True))
+    print("follow-up tables written from", R.n, "records")
+
+
+if __name__ == "__main__":
+    main()

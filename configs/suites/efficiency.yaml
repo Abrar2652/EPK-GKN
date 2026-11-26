@@ -1,0 +1,23 @@
+suite: efficiency
+description: Baseline-relative preprocessing, training, inference, RAM and GPU-memory comparison.
+datasets: [MUTAG, ENZYMES, IMDB-BINARY, REDDIT-BINARY, ogbg-molhiv, ZINC]
+folds: 1
+seeds: [0]
+jobs:
+  - name: HSP-GKN-reimpl
+    kind: kernel
+    fresh_cache: true
+    feature: {placement: raw, k: 0, structural: [], cutoff: 8, normalize_graph: true}
+    grid: &eg {lr: [0.001], weight_decay: [0.0001], dropout: [0.2], total_hidden: [256], epochs: [50], patience: [50], batch_size: [128], norm: [batch_norm]}
+  - name: EPK-GKN
+    kind: kernel
+    fresh_cache: true
+    feature: {placement: inside_path, k: 2, structural: [degree, core, clustering], cutoff: 8, normalize_graph: true}
+    grid: *eg
+  - name: GIN
+    kind: gin
+    grid: {lr: [0.001], weight_decay: [0.0001], dropout: [0.2], hidden: [128], layers: [4], epochs: [50], patience: [50], batch_size: [64]}
+  - name: GraphGPS
+    kind: gps
+    fresh_posenc: true
+    grid: {lr: [0.001], weight_decay: [0.0001], dropout: [0.2], hidden: [128], layers: [4], heads: [4], lap_pe_dim: [8], epochs: [50], patience: [50], batch_size: [64]}

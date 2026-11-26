@@ -1,0 +1,1 @@
+{"model": "HSP-GKN-reimpl", "rep": 2, "build_seconds": 2069.819094904, "save_seconds": 2.1477891670074314, "cache_bytes": 13233130, "per_graph_seconds": {"median": 0.1666768174909521, "p95": 6.009424298198428, "max": 37.972696891985834, "sum": 2069.1622616653913}, "largest_graph_nodes": 3782, "threads": 1, "cpu": "x86_64"}

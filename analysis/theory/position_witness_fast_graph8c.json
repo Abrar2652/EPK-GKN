@@ -1,0 +1,25 @@
+{
+ "catalogue": "graph8c.g6",
+ "graphs": 11117,
+ "n": 8,
+ "all": {
+  "distinct_length_summaries_float": 11111,
+  "graphs_in_shared_buckets": 12,
+  "exact_length_summary_collision_classes": 6,
+  "exact_pairs_equal_in_length_and_position": 6,
+  "full_lift_length_to_position_witness_pairs": 0,
+  "witnesses": [],
+  "stage1_seconds": 0.7906358242034912,
+  "stage2_seconds": 0.20976972579956055
+ },
+ "tie": {
+  "distinct_length_summaries_float": 11111,
+  "graphs_in_shared_buckets": 12,
+  "exact_length_summary_collision_classes": 6,
+  "exact_pairs_equal_in_length_and_position": 6,
+  "full_lift_length_to_position_witness_pairs": 0,
+  "witnesses": [],
+  "stage1_seconds": 0.8230857849121094,
+  "stage2_seconds": 0.14786601066589355
+ }
+}

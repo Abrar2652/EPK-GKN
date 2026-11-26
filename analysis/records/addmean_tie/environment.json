@@ -1,0 +1,6 @@
+{
+ "python": "3.10.20",
+ "torch": "2.4.0+cu121",
+ "numpy": "1.26.4",
+ "split_sha": "828bc9469ffcf3bd"
+}

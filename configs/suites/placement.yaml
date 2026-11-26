@@ -1,0 +1,27 @@
+suite: placement
+description: Critical inside-path vs post-pooling / length-only / position-shuffle ablation.
+datasets: [MUTAG, ENZYMES, IMDB-BINARY, IMDB-MULTI, REDDIT-BINARY, REDDIT-MULTI-5K]
+folds: 10
+seeds: [0]
+jobs:
+  - name: Raw-HSP
+    kind: kernel
+    feature: {placement: raw, k: 0, structural: [], cutoff: 10, normalize_graph: true}
+    grid: &kg {lr: [0.001, 0.003], weight_decay: [0.0001], dropout: [0.2], total_hidden: [400], epochs: [300], patience: [50], batch_size: [128], norm: [batch_norm]}
+  - name: PostPool-Enrichment
+    kind: kernel
+    post_pool: true
+    feature: {placement: post_pool, k: 2, structural: [degree, core, clustering], cutoff: 10, normalize_graph: true}
+    grid: *kg
+  - name: LengthOnly-Enrichment
+    kind: kernel
+    feature: {placement: length_only, k: 2, structural: [degree, core, clustering], cutoff: 10, normalize_graph: true}
+    grid: *kg
+  - name: PositionShuffle-Enrichment
+    kind: kernel
+    feature: {placement: position_shuffle, k: 2, structural: [degree, core, clustering], cutoff: 10, normalize_graph: true}
+    grid: *kg
+  - name: InsidePath-EPK
+    kind: kernel
+    feature: {placement: inside_path, k: 2, structural: [degree, core, clustering], cutoff: 10, normalize_graph: true}
+    grid: *kg

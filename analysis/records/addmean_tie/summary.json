@@ -1,0 +1,292 @@
+{
+ "definition": "MAE(added channels averaged) - MAE(full positions); positive favors keeping the positions of the added channels",
+ "path_rule": "tie-averaged (all ordered pairs, weight 1 / number of shortest paths), training, validation and test",
+ "complete_pairs": 5,
+ "incomplete": [],
+ "pairs": [
+  {
+   "seed": 0,
+   "full": 0.3995861246315762,
+   "added_averaged": 0.4527441745167598,
+   "difference": 0.05315804988518358
+  },
+  {
+   "seed": 1,
+   "full": 0.4066624722471461,
+   "added_averaged": 0.4325508329337463,
+   "difference": 0.02588836068660022
+  },
+  {
+   "seed": 2,
+   "full": 0.4195871102744713,
+   "added_averaged": 0.44141376413661054,
+   "difference": 0.021826653862139223
+  },
+  {
+   "seed": 3,
+   "full": 0.4060702589210123,
+   "added_averaged": 0.42732935563009233,
+   "difference": 0.02125909670908005
+  },
+  {
+   "seed": 4,
+   "full": 0.4181066681323573,
+   "added_averaged": 0.4159193023312837,
+   "difference": -0.002187365801073593
+  }
+ ],
+ "mean_difference": 0.023988959068385895,
+ "seed_bootstrap_95": [
+  0.008230583429103733,
+  0.040625491475965836
+ ],
+ "positive_pairs": 4,
+ "negative_pairs": 1,
+ "mean_mae_full": 0.41000252684131266,
+ "mean_mae_added_averaged": 0.4339914859096986,
+ "sd_mae_full": 0.00855367576449495,
+ "sd_mae_added_averaged": 0.013962600261256761,
+ "interval_scope": "training seeds on one fixed split; not a statement about other molecules or splits",
+ "runs": {
+  "full_pos|0": {
+   "mae": 0.3995861246315762,
+   "record_test_metric": 0.39958614110946655,
+   "val_mae": 0.4146333336830139,
+   "selected_epoch": 87,
+   "epochs_ran": 113,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 75.34612464904785,
+   "train_seconds": 43.18655007099733,
+   "templates": 261
+  },
+  "full_pos|1": {
+   "mae": 0.4066624722471461,
+   "record_test_metric": 0.4066624641418457,
+   "val_mae": 0.4081522226333618,
+   "selected_epoch": 129,
+   "epochs_ran": 150,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 104.76338076591492,
+   "train_seconds": 56.22481287003029,
+   "templates": 261
+  },
+  "full_pos|2": {
+   "mae": 0.4195871102744713,
+   "record_test_metric": 0.419587105512619,
+   "val_mae": 0.41778331995010376,
+   "selected_epoch": 71,
+   "epochs_ran": 97,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 168.7809808254242,
+   "train_seconds": 94.35286924400134,
+   "templates": 261
+  },
+  "full_pos|3": {
+   "mae": 0.4060702589210123,
+   "record_test_metric": 0.4060702621936798,
+   "val_mae": 0.40157532691955566,
+   "selected_epoch": 130,
+   "epochs_ran": 150,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 95.3946270942688,
+   "train_seconds": 58.589088165026624,
+   "templates": 261
+  },
+  "full_pos|4": {
+   "mae": 0.4181066681323573,
+   "record_test_metric": 0.41810664534568787,
+   "val_mae": 0.4113385081291199,
+   "selected_epoch": 77,
+   "epochs_ran": 103,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 57.64493107795715,
+   "train_seconds": 36.93949506001081,
+   "templates": 261
+  },
+  "full_addmean|0": {
+   "mae": 0.4527441745167598,
+   "record_test_metric": 0.45274418592453003,
+   "val_mae": 0.44159919023513794,
+   "selected_epoch": 94,
+   "epochs_ran": 120,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 75.34815287590027,
+   "train_seconds": 45.56961014395347,
+   "templates": 261
+  },
+  "full_addmean|1": {
+   "mae": 0.4325508329337463,
+   "record_test_metric": 0.432550847530365,
+   "val_mae": 0.42482292652130127,
+   "selected_epoch": 139,
+   "epochs_ran": 150,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 70.51315927505493,
+   "train_seconds": 55.87938236101763,
+   "templates": 261
+  },
+  "full_addmean|2": {
+   "mae": 0.44141376413661054,
+   "record_test_metric": 0.4414137601852417,
+   "val_mae": 0.43722113966941833,
+   "selected_epoch": 138,
+   "epochs_ran": 150,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 73.20467519760132,
+   "train_seconds": 49.55685440800153,
+   "templates": 261
+  },
+  "full_addmean|3": {
+   "mae": 0.42732935563009233,
+   "record_test_metric": 0.4273293614387512,
+   "val_mae": 0.42438238859176636,
+   "selected_epoch": 127,
+   "epochs_ran": 150,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 83.3277497291565,
+   "train_seconds": 50.7153825580026,
+   "templates": 261
+  },
+  "full_addmean|4": {
+   "mae": 0.4159193023312837,
+   "record_test_metric": 0.41591930389404297,
+   "val_mae": 0.4226808547973633,
+   "selected_epoch": 136,
+   "epochs_ran": 150,
+   "hp": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "total_hidden": 256,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 256,
+    "norm": "batch_norm"
+   },
+   "param_count": 147781,
+   "feature_dim": 3132,
+   "split_sha": "828bc9469ffcf3bd",
+   "device": "NVIDIA RTX A5000",
+   "wall_seconds": 105.98587584495544,
+   "train_seconds": 56.873507270996924,
+   "templates": 261
+  }
+ }
+}

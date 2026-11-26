@@ -1,0 +1,16 @@
+{
+ "frozen_at_utc": "2026-11-26T19:08:43.792611Z",
+ "new_arm_records_existing_at_freeze": 0,
+ "sha256": {
+  "analyze_addmean_tie.py": "de27d88d2f5d8a9b34a4617e74d1e0649f3b34bc059f398e7149aa9d5ad8abdf",
+  "check_addmean_tie.py": "f477ecd19529a456b1c4ce3b4fe4f7237b4ec4dde772008e5d76abddf6530ab1",
+  "run_followup.py": "a25bcf11d3d0c8ea38382c74f8b8895bc594b496783ad0ee9e40c4b8ff90be10",
+  "revlib.py": "6062fcb3e3c8038d3369392c3e6a8d8c25fdfb635d02ff99a1c293e763e6cb28",
+  "make_followup_tables.py": "6717813c352c37eb232f2c171cf581ac54aec36fe620300b3df5659ec72fa5fc"
+ },
+ "configuration_identifiers": {
+  "full_positions": "ZINC__master__full_pos__tie__train__f0_s{0..4} (archived; checkpoints and predictions verified in precheck.json)",
+  "added_channels_averaged": "ZINC__master__full_addmean__tie__train__f0_s{0..4} (new)"
+ },
+ "note": "Hashes were taken of the working copies before the control arm was trained; the published scripts differ from them only in the name of the top-level directory in path strings and comments."
+}

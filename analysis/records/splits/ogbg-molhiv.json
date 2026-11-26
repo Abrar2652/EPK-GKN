@@ -1,0 +1,1 @@
+{"dataset": "ogbg-molhiv", "graphs": 41127, "splits": [{"fold": 0, "seed": 0, "sha": "18aba1f55bc32e10", "sizes": {"train": 32901, "test": 4113, "val": 4113}}]}

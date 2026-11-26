@@ -1,0 +1,188 @@
+{"cache_key": "b0087f95ca29998c", "dataset": "BZR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "b0087f95ca29998c", "dataset": "ENZYMES", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "b0087f95ca29998c", "dataset": "IMDB-BINARY", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "b0087f95ca29998c", "dataset": "IMDB-MULTI", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "b0087f95ca29998c", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "b0087f95ca29998c", "dataset": "PTC_MR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "ad83e9f47fc3bfa9", "dataset": "BZR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "ad83e9f47fc3bfa9", "dataset": "ENZYMES", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "ad83e9f47fc3bfa9", "dataset": "IMDB-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "ad83e9f47fc3bfa9", "dataset": "IMDB-MULTI", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "ad83e9f47fc3bfa9", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "ad83e9f47fc3bfa9", "dataset": "PTC_MR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4b79901a584affe5", "dataset": "BZR", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4b79901a584affe5", "dataset": "ENZYMES", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4b79901a584affe5", "dataset": "IMDB-BINARY", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4b79901a584affe5", "dataset": "IMDB-MULTI", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4b79901a584affe5", "dataset": "MUTAG", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4b79901a584affe5", "dataset": "PTC_MR", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "92342ff610bf5e8b", "dataset": "BZR", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "92342ff610bf5e8b", "dataset": "ENZYMES", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "92342ff610bf5e8b", "dataset": "IMDB-BINARY", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "92342ff610bf5e8b", "dataset": "IMDB-MULTI", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "92342ff610bf5e8b", "dataset": "MUTAG", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "92342ff610bf5e8b", "dataset": "PTC_MR", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "048f70d5d82545e8", "dataset": "BZR", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "048f70d5d82545e8", "dataset": "ENZYMES", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "048f70d5d82545e8", "dataset": "IMDB-BINARY", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "048f70d5d82545e8", "dataset": "IMDB-MULTI", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "048f70d5d82545e8", "dataset": "MUTAG", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "048f70d5d82545e8", "dataset": "PTC_MR", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4f498086bb111d45", "dataset": "BZR", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4f498086bb111d45", "dataset": "ENZYMES", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4f498086bb111d45", "dataset": "IMDB-BINARY", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4f498086bb111d45", "dataset": "IMDB-MULTI", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4f498086bb111d45", "dataset": "MUTAG", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "4f498086bb111d45", "dataset": "PTC_MR", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "bc5ece21d198f89b", "dataset": "BZR", "job_index": 6, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "bc5ece21d198f89b", "dataset": "ENZYMES", "job_index": 6, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "bc5ece21d198f89b", "dataset": "IMDB-BINARY", "job_index": 6, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "bc5ece21d198f89b", "dataset": "IMDB-MULTI", "job_index": 6, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "bc5ece21d198f89b", "dataset": "MUTAG", "job_index": 6, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "bc5ece21d198f89b", "dataset": "PTC_MR", "job_index": 6, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "6b52d52867e2440b", "dataset": "BZR", "job_index": 7, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "6b52d52867e2440b", "dataset": "ENZYMES", "job_index": 7, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "6b52d52867e2440b", "dataset": "IMDB-BINARY", "job_index": 7, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "6b52d52867e2440b", "dataset": "IMDB-MULTI", "job_index": 7, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "6b52d52867e2440b", "dataset": "MUTAG", "job_index": 7, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "6b52d52867e2440b", "dataset": "PTC_MR", "job_index": 7, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "1cccab0355b6fdf8", "dataset": "BZR", "job_index": 8, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "1cccab0355b6fdf8", "dataset": "ENZYMES", "job_index": 8, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "1cccab0355b6fdf8", "dataset": "IMDB-BINARY", "job_index": 8, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "1cccab0355b6fdf8", "dataset": "IMDB-MULTI", "job_index": 8, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "1cccab0355b6fdf8", "dataset": "MUTAG", "job_index": 8, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "1cccab0355b6fdf8", "dataset": "PTC_MR", "job_index": 8, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/ablations.yaml", "sweep_json": "{}"}
+{"cache_key": "b0087f95ca29998c", "dataset": "REDDIT-BINARY", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/convergence.yaml", "sweep_json": "{}"}
+{"cache_key": "6b52d52867e2440b", "dataset": "REDDIT-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/convergence.yaml", "sweep_json": "{}"}
+{"cache_key": "abc75787e26a61f5", "dataset": "BZR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 1.0}"}
+{"cache_key": "ea113a82318b0519", "dataset": "BZR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.75}"}
+{"cache_key": "1d670aa028bbaa42", "dataset": "BZR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.5}"}
+{"cache_key": "8bc80e7e5d4458a5", "dataset": "BZR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.25}"}
+{"cache_key": "4ce4b8d26cb8235a", "dataset": "BZR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.0}"}
+{"cache_key": "abc75787e26a61f5", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 1.0}"}
+{"cache_key": "ea113a82318b0519", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.75}"}
+{"cache_key": "1d670aa028bbaa42", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.5}"}
+{"cache_key": "8bc80e7e5d4458a5", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.25}"}
+{"cache_key": "4ce4b8d26cb8235a", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.0}"}
+{"cache_key": "abc75787e26a61f5", "dataset": "ENZYMES", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 1.0}"}
+{"cache_key": "ea113a82318b0519", "dataset": "ENZYMES", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.75}"}
+{"cache_key": "1d670aa028bbaa42", "dataset": "ENZYMES", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.5}"}
+{"cache_key": "8bc80e7e5d4458a5", "dataset": "ENZYMES", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.25}"}
+{"cache_key": "4ce4b8d26cb8235a", "dataset": "ENZYMES", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.0}"}
+{"cache_key": "abc75787e26a61f5", "dataset": "PROTEINS", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 1.0}"}
+{"cache_key": "ea113a82318b0519", "dataset": "PROTEINS", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.75}"}
+{"cache_key": "1d670aa028bbaa42", "dataset": "PROTEINS", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.5}"}
+{"cache_key": "8bc80e7e5d4458a5", "dataset": "PROTEINS", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.25}"}
+{"cache_key": "4ce4b8d26cb8235a", "dataset": "PROTEINS", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.0}"}
+{"cache_key": "832c98331a548db1", "dataset": "BZR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 1.0}"}
+{"cache_key": "dc56dcc6cfdafd4b", "dataset": "BZR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.75}"}
+{"cache_key": "47d5b81ae24c4d15", "dataset": "BZR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.5}"}
+{"cache_key": "902d435ca044e1cf", "dataset": "BZR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.25}"}
+{"cache_key": "ae37ef6840eed276", "dataset": "BZR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.0}"}
+{"cache_key": "832c98331a548db1", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 1.0}"}
+{"cache_key": "dc56dcc6cfdafd4b", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.75}"}
+{"cache_key": "47d5b81ae24c4d15", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.5}"}
+{"cache_key": "902d435ca044e1cf", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.25}"}
+{"cache_key": "ae37ef6840eed276", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.0}"}
+{"cache_key": "832c98331a548db1", "dataset": "ENZYMES", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 1.0}"}
+{"cache_key": "dc56dcc6cfdafd4b", "dataset": "ENZYMES", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.75}"}
+{"cache_key": "47d5b81ae24c4d15", "dataset": "ENZYMES", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.5}"}
+{"cache_key": "902d435ca044e1cf", "dataset": "ENZYMES", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.25}"}
+{"cache_key": "ae37ef6840eed276", "dataset": "ENZYMES", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.0}"}
+{"cache_key": "832c98331a548db1", "dataset": "PROTEINS", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 1.0}"}
+{"cache_key": "dc56dcc6cfdafd4b", "dataset": "PROTEINS", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.75}"}
+{"cache_key": "47d5b81ae24c4d15", "dataset": "PROTEINS", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.5}"}
+{"cache_key": "902d435ca044e1cf", "dataset": "PROTEINS", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.25}"}
+{"cache_key": "ae37ef6840eed276", "dataset": "PROTEINS", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{\"evidence_keep_prob\": 0.0}"}
+{"cache_key": "83a87b1a55455cad", "dataset": "BZR", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "83a87b1a55455cad", "dataset": "MUTAG", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "83a87b1a55455cad", "dataset": "ENZYMES", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "83a87b1a55455cad", "dataset": "PROTEINS", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "b842c14ac7a67bd9", "dataset": "BZR", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "b842c14ac7a67bd9", "dataset": "MUTAG", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "b842c14ac7a67bd9", "dataset": "ENZYMES", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "b842c14ac7a67bd9", "dataset": "PROTEINS", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "94260be7a23d9ae5", "dataset": "BZR", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "94260be7a23d9ae5", "dataset": "MUTAG", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "94260be7a23d9ae5", "dataset": "ENZYMES", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "94260be7a23d9ae5", "dataset": "PROTEINS", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "5d7e914575fcf197", "dataset": "BZR", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "5d7e914575fcf197", "dataset": "MUTAG", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "5d7e914575fcf197", "dataset": "ENZYMES", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "5d7e914575fcf197", "dataset": "PROTEINS", "job_index": 5, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/feature_degradation.yaml", "sweep_json": "{}"}
+{"cache_key": "fb87c5f297315b3e", "dataset": "ogbg-molhiv", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/modern_main.yaml", "sweep_json": "{}"}
+{"cache_key": "fb87c5f297315b3e", "dataset": "ZINC", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/modern_main.yaml", "sweep_json": "{}"}
+{"cache_key": "98cf9d9478a408c1", "dataset": "ogbg-molhiv", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/modern_main.yaml", "sweep_json": "{}"}
+{"cache_key": "98cf9d9478a408c1", "dataset": "ZINC", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/modern_main.yaml", "sweep_json": "{}"}
+{"dataset": "ogbg-molhiv", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "ZINC", "kind": "lappe", "lap_pe_dim": 8}
+{"cache_key": "7ab25eb4469f8a49", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"edge_drop_prob\": 0.1}"}
+{"cache_key": "c32c348842f85e46", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"edge_drop_prob\": 0.2}"}
+{"cache_key": "c8c9de41d1f57531", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"edge_drop_prob\": 0.3}"}
+{"cache_key": "45833ff4f3fa9188", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"edge_drop_prob\": 0.5}"}
+{"cache_key": "7ab25eb4469f8a49", "dataset": "IMDB-BINARY", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"edge_drop_prob\": 0.1}"}
+{"cache_key": "c32c348842f85e46", "dataset": "IMDB-BINARY", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"edge_drop_prob\": 0.2}"}
+{"cache_key": "c8c9de41d1f57531", "dataset": "IMDB-BINARY", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"edge_drop_prob\": 0.3}"}
+{"cache_key": "45833ff4f3fa9188", "dataset": "IMDB-BINARY", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"edge_drop_prob\": 0.5}"}
+{"cache_key": "edc9d1b2ee2191d1", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"feature_noise_std\": 0.05}"}
+{"cache_key": "365d6b20ace5da02", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"feature_noise_std\": 0.1}"}
+{"cache_key": "aa830c2aca5c4ddd", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"feature_noise_std\": 0.25}"}
+{"cache_key": "5ef08fd213e338b0", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"feature_noise_std\": 0.5}"}
+{"cache_key": "edc9d1b2ee2191d1", "dataset": "IMDB-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"feature_noise_std\": 0.05}"}
+{"cache_key": "365d6b20ace5da02", "dataset": "IMDB-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"feature_noise_std\": 0.1}"}
+{"cache_key": "aa830c2aca5c4ddd", "dataset": "IMDB-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"feature_noise_std\": 0.25}"}
+{"cache_key": "5ef08fd213e338b0", "dataset": "IMDB-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/perturbation.yaml", "sweep_json": "{\"feature_noise_std\": 0.5}"}
+{"cache_key": "b0087f95ca29998c", "dataset": "REDDIT-MULTI-5K", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "8472c264f20974c5", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "8472c264f20974c5", "dataset": "ENZYMES", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "8472c264f20974c5", "dataset": "IMDB-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "8472c264f20974c5", "dataset": "IMDB-MULTI", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "8472c264f20974c5", "dataset": "REDDIT-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "8472c264f20974c5", "dataset": "REDDIT-MULTI-5K", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "e468bfa041a1d469", "dataset": "MUTAG", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "e468bfa041a1d469", "dataset": "ENZYMES", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "e468bfa041a1d469", "dataset": "IMDB-BINARY", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "e468bfa041a1d469", "dataset": "IMDB-MULTI", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "e468bfa041a1d469", "dataset": "REDDIT-BINARY", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "e468bfa041a1d469", "dataset": "REDDIT-MULTI-5K", "job_index": 2, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "54fefcbf13099cb2", "dataset": "MUTAG", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "54fefcbf13099cb2", "dataset": "ENZYMES", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "54fefcbf13099cb2", "dataset": "IMDB-BINARY", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "54fefcbf13099cb2", "dataset": "IMDB-MULTI", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "54fefcbf13099cb2", "dataset": "REDDIT-BINARY", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "54fefcbf13099cb2", "dataset": "REDDIT-MULTI-5K", "job_index": 3, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "6b52d52867e2440b", "dataset": "REDDIT-MULTI-5K", "job_index": 4, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/placement.yaml", "sweep_json": "{}"}
+{"cache_key": "3609afc9ce67874d", "dataset": "BZR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "06e79687c96792de", "dataset": "MUTAG", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "c6f5ebbdebdc62dc", "dataset": "NCI1", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "15cd6c8de03557e3", "dataset": "PTC_MR", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "61ab0571a87110cc", "dataset": "DD", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "6726b3a2d1b298d3", "dataset": "PROTEINS", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "b8e5e0473eedfcd9", "dataset": "COLLAB", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "74b9fb117e3af8cb", "dataset": "IMDB-BINARY", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "74b9fb117e3af8cb", "dataset": "IMDB-MULTI", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "b8e5e0473eedfcd9", "dataset": "REDDIT-BINARY", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "74b9fb117e3af8cb", "dataset": "REDDIT-MULTI-5K", "job_index": 0, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "dc1c25524e3256cd", "dataset": "BZR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "4d02deb8ec1c5e13", "dataset": "MUTAG", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "e8650b5da9dd7b24", "dataset": "NCI1", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "3d32f301a5eafd44", "dataset": "PTC_MR", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "303d39e174d4ceae", "dataset": "DD", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "bc9e0cdc51e0f1da", "dataset": "PROTEINS", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "80dfe829105afe9c", "dataset": "COLLAB", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "d9820e5c6fd6c315", "dataset": "IMDB-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "d9820e5c6fd6c315", "dataset": "IMDB-MULTI", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "80dfe829105afe9c", "dataset": "REDDIT-BINARY", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"cache_key": "d9820e5c6fd6c315", "dataset": "REDDIT-MULTI-5K", "job_index": 1, "kind": "kernel", "seed": 0, "suite_config": "configs/suites/tu_main.yaml", "sweep_json": "{}"}
+{"dataset": "BZR", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "MUTAG", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "NCI1", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "PTC_MR", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "DD", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "ENZYMES", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "PROTEINS", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "COLLAB", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "IMDB-BINARY", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "IMDB-MULTI", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "REDDIT-BINARY", "kind": "lappe", "lap_pe_dim": 8}
+{"dataset": "REDDIT-MULTI-5K", "kind": "lappe", "lap_pe_dim": 8}

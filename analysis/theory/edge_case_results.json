@@ -1,0 +1,13 @@
+{
+ "modes_passing_all_edge_cases": [
+  "hsp_igraph",
+  "representative",
+  "all_geodesic"
+ ],
+ "reversal_symmetric_on_40_random_graphs": {
+  "hsp_igraph": false,
+  "representative": false,
+  "all_geodesic": true
+ },
+ "gram_min_eigenvalue": -1.1023595601500357e-15
+}

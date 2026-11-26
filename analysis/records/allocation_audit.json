@@ -1,0 +1,1673 @@
+{
+ "MUTAG": {
+  "cutoff": 5,
+  "template_budget": 600,
+  "graphs": 188,
+  "raw_feature_dim": 7,
+  "collection": {
+   "support_max_length": 5,
+   "realized_width": 604
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 605,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 2,
+    "realized_width_train": 609,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 3,
+    "realized_width_train": 608,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 604,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 5,
+    "max_abs_width_change": 2,
+    "realized_width_train": 610,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 5,
+    "max_abs_width_change": 2,
+    "realized_width_train": 612,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 604,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 5,
+    "max_abs_width_change": 2,
+    "realized_width_train": 612,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 5,
+    "max_abs_width_change": 2,
+    "realized_width_train": 611,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 5,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 603,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 9,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 3,
+   "realized_width_train_range": [
+    603,
+    612
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "PTC_MR": {
+  "cutoff": 30,
+  "template_budget": 200,
+  "graphs": 344,
+  "raw_feature_dim": 18,
+  "collection": {
+   "support_max_length": 30,
+   "realized_width": 276
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 277,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 276,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 273,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 6,
+    "max_abs_width_change": 1,
+    "realized_width_train": 274,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 274,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 5,
+    "max_abs_width_change": 1,
+    "realized_width_train": 273,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 6,
+    "max_abs_width_change": 1,
+    "realized_width_train": 272,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 276,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 274,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 30,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 6,
+    "max_abs_width_change": 1,
+    "realized_width_train": 272,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 8,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 1,
+   "realized_width_train_range": [
+    272,
+    277
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "BZR": {
+  "cutoff": 13,
+  "template_budget": 350,
+  "graphs": 405,
+  "raw_feature_dim": 56,
+  "collection": {
+   "support_max_length": 13,
+   "realized_width": 358
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 1,
+    "realized_width_train": 356,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 357,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 357,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 358,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 357,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 1,
+    "realized_width_train": 356,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 357,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 356,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 358,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 13,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 357,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 10,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 1,
+   "realized_width_train_range": [
+    356,
+    358
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "NCI1": {
+  "cutoff": 38,
+  "template_budget": 600,
+  "graphs": 4110,
+  "raw_feature_dim": 37,
+  "collection": {
+   "support_max_length": 38,
+   "realized_width": 679
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 681,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 680,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 679,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 1,
+    "realized_width_train": 679,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 679,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 678,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 1,
+    "realized_width_train": 681,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 680,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 680,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 38,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 680,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 9,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 1,
+   "realized_width_train_range": [
+    678,
+    681
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "ENZYMES": {
+  "cutoff": 10,
+  "template_budget": 400,
+  "graphs": 600,
+  "raw_feature_dim": 21,
+  "collection": {
+   "support_max_length": 10,
+   "realized_width": 407
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 8,
+    "max_abs_width_change": 2,
+    "realized_width_train": 406,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 406,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 407,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 406,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 406,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 1,
+    "realized_width_train": 405,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 406,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 406,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 407,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 10,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 405,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 10,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 2,
+   "realized_width_train_range": [
+    405,
+    407
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "PROTEINS": {
+  "cutoff": 58,
+  "template_budget": 400,
+  "graphs": 1113,
+  "raw_feature_dim": 4,
+  "collection": {
+   "support_max_length": 58,
+   "realized_width": 549
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 51,
+    "support_changed": true,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 23,
+    "max_abs_width_change": 5,
+    "realized_width_train": 533,
+    "heldout_graphs_with_unseen_lengths": 1
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 58,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 8,
+    "max_abs_width_change": 1,
+    "realized_width_train": 545,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 58,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 1,
+    "realized_width_train": 551,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 51,
+    "support_changed": true,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 22,
+    "max_abs_width_change": 5,
+    "realized_width_train": 531,
+    "heldout_graphs_with_unseen_lengths": 1
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 58,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 7,
+    "max_abs_width_change": 1,
+    "realized_width_train": 548,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 58,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 14,
+    "max_abs_width_change": 1,
+    "realized_width_train": 549,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 58,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 9,
+    "max_abs_width_change": 2,
+    "realized_width_train": 547,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 58,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 1,
+    "realized_width_train": 547,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 51,
+    "support_changed": true,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 17,
+    "max_abs_width_change": 5,
+    "realized_width_train": 529,
+    "heldout_graphs_with_unseen_lengths": 1
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 58,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 7,
+    "max_abs_width_change": 1,
+    "realized_width_train": 548,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 10,
+   "splits_with_changed_support": 3,
+   "max_abs_width_change": 5,
+   "realized_width_train_range": [
+    529,
+    551
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 3
+  }
+ },
+ "DD": {
+  "cutoff": 68,
+  "template_budget": 300,
+  "graphs": 1178,
+  "raw_feature_dim": 89,
+  "collection": {
+   "support_max_length": 68,
+   "realized_width": 475
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 5,
+    "max_abs_width_change": 1,
+    "realized_width_train": 470,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 8,
+    "max_abs_width_change": 1,
+    "realized_width_train": 467,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 9,
+    "max_abs_width_change": 1,
+    "realized_width_train": 466,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 10,
+    "max_abs_width_change": 1,
+    "realized_width_train": 469,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 7,
+    "max_abs_width_change": 1,
+    "realized_width_train": 468,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 8,
+    "max_abs_width_change": 1,
+    "realized_width_train": 467,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 10,
+    "max_abs_width_change": 1,
+    "realized_width_train": 465,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 9,
+    "max_abs_width_change": 1,
+    "realized_width_train": 468,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 11,
+    "max_abs_width_change": 1,
+    "realized_width_train": 482,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 68,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 17,
+    "max_abs_width_change": 3,
+    "realized_width_train": 507,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 10,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 3,
+   "realized_width_train_range": [
+    465,
+    507
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "IMDB-BINARY": {
+  "cutoff": 20,
+  "template_budget": 700,
+  "graphs": 1000,
+  "raw_feature_dim": 136,
+  "collection": {
+   "support_max_length": 3,
+   "realized_width": 703,
+   "degree_vocabulary": 136
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 701,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 136,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 3,
+    "realized_width_train": 703,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 136,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 4,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 136,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 12,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 84,
+    "vocabulary_changed": true,
+    "heldout_graphs_with_unseen_degree": 1
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 3,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 136,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 4,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 84,
+    "vocabulary_changed": true,
+    "heldout_graphs_with_unseen_degree": 1
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 136,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 6,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 136,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 701,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 136,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 6,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 136,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 10,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 12,
+   "realized_width_train_range": [
+    701,
+    703
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0,
+   "splits_with_changed_vocabulary": 2,
+   "heldout_graphs_with_unseen_degree_total": 2
+  }
+ },
+ "IMDB-MULTI": {
+  "cutoff": 20,
+  "template_budget": 300,
+  "graphs": 1500,
+  "raw_feature_dim": 89,
+  "collection": {
+   "support_max_length": 3,
+   "realized_width": 302,
+   "degree_vocabulary": 89
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 4,
+    "realized_width_train": 301,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 78,
+    "vocabulary_changed": true,
+    "heldout_graphs_with_unseen_degree": 1
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 3,
+    "realized_width_train": 302,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 3,
+    "realized_width_train": 301,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 302,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 302,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 302,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 5,
+    "realized_width_train": 302,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 301,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 302,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 302,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 89,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 10,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 5,
+   "realized_width_train_range": [
+    301,
+    302
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0,
+   "splits_with_changed_vocabulary": 1,
+   "heldout_graphs_with_unseen_degree_total": 1
+  }
+ },
+ "COLLAB": {
+  "cutoff": 20,
+  "template_budget": 700,
+  "graphs": 5000,
+  "raw_feature_dim": 492,
+  "collection": {
+   "support_max_length": 3,
+   "realized_width": 701,
+   "degree_vocabulary": 492
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 3,
+    "realized_width_train": 701,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 2,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 487,
+    "vocabulary_changed": true,
+    "heldout_graphs_with_unseen_degree": 1
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 2,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 701,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 701,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 2,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 3,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 702,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 701,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 3,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 5,
+    "realized_width_train": 701,
+    "heldout_graphs_with_unseen_lengths": 0,
+    "degree_vocabulary_train": 492,
+    "vocabulary_changed": false,
+    "heldout_graphs_with_unseen_degree": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 9,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 5,
+   "realized_width_train_range": [
+    701,
+    702
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0,
+   "splits_with_changed_vocabulary": 1,
+   "heldout_graphs_with_unseen_degree_total": 1
+  }
+ },
+ "REDDIT-BINARY": {
+  "cutoff": 20,
+  "template_budget": 500,
+  "graphs": 2000,
+  "raw_feature_dim": 1,
+  "collection": {
+   "support_max_length": 20,
+   "realized_width": 564
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 2,
+    "realized_width_train": 563,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 564,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 5,
+    "max_abs_width_change": 4,
+    "realized_width_train": 563,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 6,
+    "max_abs_width_change": 5,
+    "realized_width_train": 564,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 7,
+    "max_abs_width_change": 8,
+    "realized_width_train": 565,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 3,
+    "realized_width_train": 564,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 565,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 2,
+    "max_abs_width_change": 1,
+    "realized_width_train": 564,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 6,
+    "max_abs_width_change": 6,
+    "realized_width_train": 564,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 4,
+    "max_abs_width_change": 1,
+    "realized_width_train": 564,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 10,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 8,
+   "realized_width_train_range": [
+    563,
+    565
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "REDDIT-MULTI-5K": {
+  "cutoff": 20,
+  "template_budget": 200,
+  "graphs": 4999,
+  "raw_feature_dim": 1,
+  "collection": {
+   "support_max_length": 20,
+   "realized_width": 265
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 266,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 1,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 264,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 2,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 3,
+    "max_abs_width_change": 1,
+    "realized_width_train": 264,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 3,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 265,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 4,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 265,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 5,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 265,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 6,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 265,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 7,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 265,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 8,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 266,
+    "heldout_graphs_with_unseen_lengths": 0
+   },
+   {
+    "fold": 9,
+    "train_support_max_length": 20,
+    "support_changed": false,
+    "allocation_changed": true,
+    "lengths_with_changed_width": 1,
+    "max_abs_width_change": 1,
+    "realized_width_train": 266,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 10,
+   "splits_with_changed_allocation": 5,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 1,
+   "realized_width_train_range": [
+    264,
+    266
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "ZINC": {
+  "cutoff": 8,
+  "template_budget": 256,
+  "graphs": 12000,
+  "raw_feature_dim": 28,
+  "collection": {
+   "support_max_length": 8,
+   "realized_width": 261
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 8,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 261,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 1,
+   "splits_with_changed_allocation": 0,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 0,
+   "realized_width_train_range": [
+    261,
+    261
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  }
+ },
+ "ogbg-molhiv": {
+  "cutoff": 8,
+  "template_budget": 256,
+  "graphs": 41127,
+  "raw_feature_dim": 174,
+  "collection": {
+   "support_max_length": 8,
+   "realized_width": 260
+  },
+  "splits": [
+   {
+    "fold": 0,
+    "train_support_max_length": 8,
+    "support_changed": false,
+    "allocation_changed": false,
+    "lengths_with_changed_width": 0,
+    "max_abs_width_change": 0,
+    "realized_width_train": 260,
+    "heldout_graphs_with_unseen_lengths": 0
+   }
+  ],
+  "standalone_rebuild_max_abs_diff": 0.0,
+  "summary": {
+   "splits": 1,
+   "splits_with_changed_allocation": 0,
+   "splits_with_changed_support": 0,
+   "max_abs_width_change": 0,
+   "realized_width_train_range": [
+    260,
+    260
+   ],
+   "heldout_graphs_with_unseen_lengths_total": 0
+  },
+  "ogb_atom_schema": {
+   "field_cardinalities": [
+    119,
+    5,
+    12,
+    12,
+    10,
+    6,
+    6,
+    2,
+    2
+   ],
+   "one_hot_dim": 174,
+   "cached_raw_feature_dim": 174,
+   "schema_branch_executed": true
+  }
+ }
+}

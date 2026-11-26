@@ -1,0 +1,23 @@
+suite: modern_main
+description: Modern small-graph benchmarks beyond TUDataset. Official/fixed splits, repeated training seeds.
+datasets: [ogbg-molhiv, ZINC]
+folds: 1
+seeds: [0, 1, 2, 3, 4]
+jobs:
+  - name: HSP-GKN-reimpl
+    kind: kernel
+    feature: {placement: raw, k: 0, structural: [], cutoff: 8, normalize_graph: true, path_mode: hsp_igraph}
+    grid: &mk {lr: [0.001, 0.003], weight_decay: [0.0001], dropout: [0.2], total_hidden: [256], epochs: [150], patience: [25], batch_size: [256], norm: [batch_norm]}
+  - name: EPK-GKN
+    kind: kernel
+    feature: {placement: inside_path, k: 2, structural: [degree, core, clustering], cutoff: 8, normalize_graph: true, path_mode: hsp_igraph}
+    grid: *mk
+  - name: GIN
+    kind: gin
+    grid: {lr: [0.001, 0.0003], weight_decay: [0.0001], dropout: [0.2], hidden: [128], layers: [5], epochs: [150], patience: [25], batch_size: [128]}
+  - name: PNA
+    kind: pna
+    grid: {lr: [0.001, 0.0003], weight_decay: [0.0001], dropout: [0.2], hidden: [128], layers: [5], epochs: [150], patience: [25], batch_size: [128]}
+  - name: GraphGPS
+    kind: gps
+    grid: {lr: [0.001, 0.0003], weight_decay: [0.0001], dropout: [0.2], hidden: [128], layers: [5], heads: [4], lap_pe_dim: [8], epochs: [150], patience: [25], batch_size: [128]}

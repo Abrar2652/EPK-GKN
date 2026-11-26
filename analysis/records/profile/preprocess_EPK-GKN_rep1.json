@@ -1,0 +1,1 @@
+{"model": "EPK-GKN", "rep": 1, "build_seconds": 2097.8991984779714, "save_seconds": 2.1203716510208324, "cache_bytes": 21092126, "per_graph_seconds": {"median": 0.1592266209772788, "p95": 5.993441417496069, "max": 39.353782924008556, "sum": 2097.1934955041506}, "largest_graph_nodes": 3782, "threads": 1, "cpu": "x86_64"}

@@ -1,0 +1,894 @@
+{
+ "all": {
+  "4": {
+   "graphs": 6,
+   "statistics": {
+    "raw": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "raw+degree_multiset": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "degree_length": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "degree_position": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "raw+global_mean_full": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_length": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_position": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 0,
+    "collide under degree_length, separated by raw+degree_multiset": 0,
+    "collide under raw+degree_multiset, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+degree_multiset": 0,
+    "collide under raw+global_mean_full, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+global_mean_full": 0,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 0,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 0,
+   "global_to_length_witness_pairs_full_lift": 0
+  },
+  "5": {
+   "graphs": 21,
+   "statistics": {
+    "raw": {
+     "distinct": 20,
+     "excess": 1,
+     "graphs_involved": 2,
+     "pairs": 1
+    },
+    "raw+degree_multiset": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "degree_length": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "degree_position": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "raw+global_mean_full": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_length": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_position": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 0,
+    "collide under degree_length, separated by raw+degree_multiset": 0,
+    "collide under raw+degree_multiset, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+degree_multiset": 0,
+    "collide under raw+global_mean_full, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+global_mean_full": 0,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 0,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 0,
+   "global_to_length_witness_pairs_full_lift": 0
+  },
+  "6": {
+   "graphs": 112,
+   "statistics": {
+    "raw": {
+     "distinct": 93,
+     "excess": 19,
+     "graphs_involved": 34,
+     "pairs": 25
+    },
+    "raw+degree_multiset": {
+     "distinct": 108,
+     "excess": 4,
+     "graphs_involved": 8,
+     "pairs": 4
+    },
+    "degree_length": {
+     "distinct": 112,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "degree_position": {
+     "distinct": 112,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "raw+global_mean_full": {
+     "distinct": 112,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_length": {
+     "distinct": 112,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_position": {
+     "distinct": 112,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 4,
+    "collide under degree_length, separated by raw+degree_multiset": 0,
+    "collide under raw+degree_multiset, separated by degree_position": 4,
+    "collide under degree_position, separated by raw+degree_multiset": 0,
+    "collide under raw+global_mean_full, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+global_mean_full": 0,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 4,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 0,
+   "global_to_length_witness_pairs_full_lift": 0
+  },
+  "7": {
+   "graphs": 853,
+   "statistics": {
+    "raw": {
+     "distinct": 438,
+     "excess": 415,
+     "graphs_involved": 574,
+     "pairs": 1160
+    },
+    "raw+degree_multiset": {
+     "distinct": 681,
+     "excess": 172,
+     "graphs_involved": 292,
+     "pairs": 264
+    },
+    "degree_length": {
+     "distinct": 835,
+     "excess": 18,
+     "graphs_involved": 35,
+     "pairs": 19
+    },
+    "degree_position": {
+     "distinct": 838,
+     "excess": 15,
+     "graphs_involved": 29,
+     "pairs": 16
+    },
+    "raw+global_mean_full": {
+     "distinct": 853,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_length": {
+     "distinct": 853,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_position": {
+     "distinct": 853,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 247,
+    "collide under degree_length, separated by raw+degree_multiset": 2,
+    "collide under raw+degree_multiset, separated by degree_position": 248,
+    "collide under degree_position, separated by raw+degree_multiset": 0,
+    "collide under raw+global_mean_full, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+global_mean_full": 16,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 264,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 3,
+   "global_to_length_witness_pairs_full_lift": 0
+  },
+  "8": {
+   "graphs": 11117,
+   "statistics": {
+    "raw": {
+     "distinct": 2527,
+     "excess": 8590,
+     "graphs_involved": 9811,
+     "pairs": 123469
+    },
+    "raw+degree_multiset": {
+     "distinct": 5860,
+     "excess": 5257,
+     "graphs_involved": 7151,
+     "pairs": 22708
+    },
+    "degree_length": {
+     "distinct": 9880,
+     "excess": 1237,
+     "graphs_involved": 2114,
+     "pairs": 1774
+    },
+    "degree_position": {
+     "distinct": 10332,
+     "excess": 785,
+     "graphs_involved": 1354,
+     "pairs": 1101
+    },
+    "raw+global_mean_full": {
+     "distinct": 10983,
+     "excess": 134,
+     "graphs_involved": 264,
+     "pairs": 138
+    },
+    "full_length": {
+     "distinct": 11111,
+     "excess": 6,
+     "graphs_involved": 12,
+     "pairs": 6
+    },
+    "full_position": {
+     "distinct": 11111,
+     "excess": 6,
+     "graphs_involved": 12,
+     "pairs": 6
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 21407,
+    "collide under degree_length, separated by raw+degree_multiset": 473,
+    "collide under raw+degree_multiset, separated by degree_position": 21610,
+    "collide under degree_position, separated by raw+degree_multiset": 3,
+    "collide under raw+global_mean_full, separated by degree_position": 9,
+    "collide under degree_position, separated by raw+global_mean_full": 972,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 22570,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 673,
+   "global_to_length_witness_pairs_full_lift": 132,
+   "global_to_length_witness": {
+    "catalogue_indices": [
+     2640,
+     2646
+    ],
+    "edges_graph_1": [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      7
+     ]
+    ],
+    "edges_graph_2": [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      7
+     ]
+    ]
+   }
+  }
+ },
+ "tie": {
+  "4": {
+   "graphs": 6,
+   "statistics": {
+    "raw": {
+     "distinct": 5,
+     "excess": 1,
+     "graphs_involved": 2,
+     "pairs": 1
+    },
+    "raw+degree_multiset": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "degree_length": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "degree_position": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "raw+global_mean_full": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_length": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_position": {
+     "distinct": 6,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 0,
+    "collide under degree_length, separated by raw+degree_multiset": 0,
+    "collide under raw+degree_multiset, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+degree_multiset": 0,
+    "collide under raw+global_mean_full, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+global_mean_full": 0,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 0,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 0,
+   "global_to_length_witness_pairs_full_lift": 0
+  },
+  "5": {
+   "graphs": 21,
+   "statistics": {
+    "raw": {
+     "distinct": 12,
+     "excess": 9,
+     "graphs_involved": 14,
+     "pairs": 15
+    },
+    "raw+degree_multiset": {
+     "distinct": 20,
+     "excess": 1,
+     "graphs_involved": 2,
+     "pairs": 1
+    },
+    "degree_length": {
+     "distinct": 19,
+     "excess": 2,
+     "graphs_involved": 4,
+     "pairs": 2
+    },
+    "degree_position": {
+     "distinct": 19,
+     "excess": 2,
+     "graphs_involved": 4,
+     "pairs": 2
+    },
+    "raw+global_mean_full": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_length": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_position": {
+     "distinct": 21,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 0,
+    "collide under degree_length, separated by raw+degree_multiset": 1,
+    "collide under raw+degree_multiset, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+degree_multiset": 1,
+    "collide under raw+global_mean_full, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+global_mean_full": 2,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 1,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 0,
+   "global_to_length_witness_pairs_full_lift": 0
+  },
+  "6": {
+   "graphs": 112,
+   "statistics": {
+    "raw": {
+     "distinct": 34,
+     "excess": 78,
+     "graphs_involved": 94,
+     "pairs": 344
+    },
+    "raw+degree_multiset": {
+     "distinct": 89,
+     "excess": 23,
+     "graphs_involved": 41,
+     "pairs": 28
+    },
+    "degree_length": {
+     "distinct": 108,
+     "excess": 4,
+     "graphs_involved": 8,
+     "pairs": 4
+    },
+    "degree_position": {
+     "distinct": 108,
+     "excess": 4,
+     "graphs_involved": 8,
+     "pairs": 4
+    },
+    "raw+global_mean_full": {
+     "distinct": 112,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_length": {
+     "distinct": 112,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_position": {
+     "distinct": 112,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 25,
+    "collide under degree_length, separated by raw+degree_multiset": 1,
+    "collide under raw+degree_multiset, separated by degree_position": 25,
+    "collide under degree_position, separated by raw+degree_multiset": 1,
+    "collide under raw+global_mean_full, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+global_mean_full": 4,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 28,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 0,
+   "global_to_length_witness_pairs_full_lift": 0
+  },
+  "7": {
+   "graphs": 853,
+   "statistics": {
+    "raw": {
+     "distinct": 98,
+     "excess": 755,
+     "graphs_involved": 811,
+     "pairs": 14448
+    },
+    "raw+degree_multiset": {
+     "distinct": 429,
+     "excess": 424,
+     "graphs_involved": 594,
+     "pairs": 1131
+    },
+    "degree_length": {
+     "distinct": 824,
+     "excess": 29,
+     "graphs_involved": 56,
+     "pairs": 31
+    },
+    "degree_position": {
+     "distinct": 827,
+     "excess": 26,
+     "graphs_involved": 50,
+     "pairs": 28
+    },
+    "raw+global_mean_full": {
+     "distinct": 853,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_length": {
+     "distinct": 853,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    },
+    "full_position": {
+     "distinct": 853,
+     "excess": 0,
+     "graphs_involved": 0,
+     "pairs": 0
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 1106,
+    "collide under degree_length, separated by raw+degree_multiset": 6,
+    "collide under raw+degree_multiset, separated by degree_position": 1108,
+    "collide under degree_position, separated by raw+degree_multiset": 5,
+    "collide under raw+global_mean_full, separated by degree_position": 0,
+    "collide under degree_position, separated by raw+global_mean_full": 28,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 1131,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 3,
+   "global_to_length_witness_pairs_full_lift": 0
+  },
+  "8": {
+   "graphs": 11117,
+   "statistics": {
+    "raw": {
+     "distinct": 306,
+     "excess": 10811,
+     "graphs_involved": 11014,
+     "pairs": 1877825
+    },
+    "raw+degree_multiset": {
+     "distinct": 2346,
+     "excess": 8771,
+     "graphs_involved": 10069,
+     "pairs": 105759
+    },
+    "degree_length": {
+     "distinct": 10060,
+     "excess": 1057,
+     "graphs_involved": 1862,
+     "pairs": 1416
+    },
+    "degree_position": {
+     "distinct": 10102,
+     "excess": 1015,
+     "graphs_involved": 1781,
+     "pairs": 1371
+    },
+    "raw+global_mean_full": {
+     "distinct": 10958,
+     "excess": 159,
+     "graphs_involved": 314,
+     "pairs": 163
+    },
+    "full_length": {
+     "distinct": 11111,
+     "excess": 6,
+     "graphs_involved": 12,
+     "pairs": 6
+    },
+    "full_position": {
+     "distinct": 11111,
+     "excess": 6,
+     "graphs_involved": 12,
+     "pairs": 6
+    }
+   },
+   "nesting": {
+    "raw+degree_multiset refines raw": true,
+    "degree_length refines raw": true,
+    "degree_position refines degree_length": true,
+    "raw+global_mean_full refines raw": true,
+    "full_length refines raw+global_mean_full": true,
+    "full_position refines full_length": true,
+    "full_position refines degree_position": true,
+    "full_length refines degree_length": true
+   },
+   "cross_pairs": {
+    "collide under raw+degree_multiset, separated by degree_length": 104612,
+    "collide under degree_length, separated by raw+degree_multiset": 269,
+    "collide under raw+degree_multiset, separated by degree_position": 104640,
+    "collide under degree_position, separated by raw+degree_multiset": 252,
+    "collide under raw+global_mean_full, separated by degree_position": 128,
+    "collide under degree_position, separated by raw+global_mean_full": 1336,
+    "collide under raw+degree_multiset, separated by raw+global_mean_full": 105596,
+    "collide under raw+global_mean_full, separated by raw+degree_multiset": 0
+   },
+   "length_to_position_witness_pairs_full_lift": 0,
+   "length_to_position_witness_pairs_degree_only": 45,
+   "global_to_length_witness_pairs_full_lift": 157,
+   "global_to_length_witness": {
+    "catalogue_indices": [
+     2638,
+     3044
+    ],
+    "edges_graph_1": [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      7
+     ]
+    ],
+    "edges_graph_2": [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ]
+    ]
+   }
+  }
+ }
+}

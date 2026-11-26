@@ -1,0 +1,39 @@
+suite: tu_main
+description: Controlled 10-fold comparison on all 12 TUDatasets with matched HSP/EPK tuning and strong modern baselines.
+datasets: [BZR, MUTAG, NCI1, PTC_MR, DD, ENZYMES, PROTEINS, COLLAB, IMDB-BINARY, IMDB-MULTI, REDDIT-BINARY, REDDIT-MULTI-5K]
+folds: 10
+seeds: [0]
+jobs:
+  # HSP and EPK get the same dataset-specific cutoff, graph-normalization choice,
+  # template budget, head normalization, and the same 2x2 optimization grid.
+  # This isolates the representation change while still allowing validation selection.
+  - name: HSP-GKN-reimpl
+    kind: kernel
+    feature: {placement: raw, k: 0, structural: [], cutoff: official, normalize_graph: official, path_mode: hsp_igraph}
+    grid: &kernel_grid
+      lr: [official, 0.001]
+      weight_decay: [official]
+      dropout: [official, 0.2]
+      total_hidden: [official]
+      epochs: [400]
+      patience: [60]
+      batch_size: [128]
+      norm: [official]
+  - name: EPK-GKN
+    kind: kernel
+    feature: {placement: inside_path, k: 2, structural: [degree, core, clustering], cutoff: official, normalize_graph: official, path_mode: hsp_igraph}
+    grid: *kernel_grid
+  - name: GIN
+    kind: gin
+    grid: {lr: [0.001, 0.0003], weight_decay: [0.0001], dropout: [0.1, 0.3], hidden: [128], layers: [4], epochs: [300], patience: [50], batch_size: [64]}
+  - name: PNA
+    kind: pna
+    grid: {lr: [0.001, 0.0003], weight_decay: [0.0001], dropout: [0.1, 0.3], hidden: [128], layers: [4], epochs: [300], patience: [50], batch_size: [64]}
+  - name: GraphGPS
+    kind: gps
+    # Size-bucketed mini-batches (size_bucketed_datasets: [...]) were tried for REDDIT-MULTI-5K to cut the
+    # padded-attention cost (7.5 -> 0.7 GPU-hours per fold) but degrade GraphGPS badly there (34% vs 56% for
+    # GIN): BatchNorm statistics become size-homogeneous during training and mismatch at evaluation. All
+    # GraphGPS runs therefore use random mini-batches like every other baseline.
+    size_bucketed_datasets: []
+    grid: {lr: [0.001, 0.0003], weight_decay: [0.0001], dropout: [0.1, 0.3], hidden: [128], layers: [4], heads: [4], lap_pe_dim: [8], epochs: [300], patience: [50], batch_size: [64]}

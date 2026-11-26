@@ -1,0 +1,226 @@
+{
+ "catalogue": "graph10c.g6",
+ "graphs": 11716571,
+ "n": 10,
+ "all": {
+  "distinct_length_summaries_float": 11688013,
+  "graphs_in_shared_buckets": 55948,
+  "exact_length_summary_collision_classes": 27390,
+  "exact_pairs_equal_in_length_and_position": 29936,
+  "full_lift_length_to_position_witness_pairs": 47,
+  "witnesses": [
+   {
+    "indices": [
+     648077,
+     650836
+    ],
+    "g6": [
+     "I?AFfVVnw",
+     "I?AFffNnw"
+    ]
+   },
+   {
+    "indices": [
+     648102,
+     650851
+    ],
+    "g6": [
+     "I?AFfVV~w",
+     "I?AFffN~w"
+    ]
+   },
+   {
+    "indices": [
+     2318165,
+     2346316
+    ],
+    "g6": [
+     "I?`ESZs^G",
+     "I?`EUI{^G"
+    ]
+   },
+   {
+    "indices": [
+     2318208,
+     2345792
+    ],
+    "g6": [
+     "I?`ESZu^W",
+     "I?`EUH}nW"
+    ]
+   },
+   {
+    "indices": [
+     2318208,
+     2346377
+    ],
+    "g6": [
+     "I?`ESZu^W",
+     "I?`EUI}^W"
+    ]
+   },
+   {
+    "indices": [
+     2318212,
+     2346395
+    ],
+    "g6": [
+     "I?`ESZu^w",
+     "I?`EUI}~W"
+    ]
+   },
+   {
+    "indices": [
+     2318242,
+     2347142
+    ],
+    "g6": [
+     "I?`ESZv^w",
+     "I?`EUJ}~W"
+    ]
+   },
+   {
+    "indices": [
+     2351331,
+     4694609
+    ],
+    "g6": [
+     "I?`EUYulW",
+     "I?bATrF}O"
+    ]
+   },
+   {
+    "indices": [
+     2351636,
+     4696995
+    ],
+    "g6": [
+     "I?`EUY}~W",
+     "I?bAUZu^w"
+    ]
+   },
+   {
+    "indices": [
+     2352532,
+     4696989
+    ],
+    "g6": [
+     "I?`EUZtng",
+     "I?bAUZu]w"
+    ]
+   },
+   {
+    "indices": [
+     2352553,
+     4695952
+    ],
+    "g6": [
+     "I?`EUZt~g",
+     "I?bAUXz~g"
+    ]
+   },
+   {
+    "indices": [
+     2352573,
+     4696263
+    ],
+    "g6": [
+     "I?`EUZunW",
+     "I?bAUYz^g"
+    ]
+   },
+   {
+    "indices": [
+     2352769,
+     4697181
+    ],
+    "g6": [
+     "I?`EUZ}~W",
+     "I?bAUZz~g"
+    ]
+   },
+   {
+    "indices": [
+     2379611,
+     5300475
+    ],
+    "g6": [
+     "I?`E]Zy|W",
+     "I?bEUZu]w"
+    ]
+   },
+   {
+    "indices": [
+     2379611,
+     5300540
+    ],
+    "g6": [
+     "I?`E]Zy|W",
+     "I?bEUZy\\w"
+    ]
+   },
+   {
+    "indices": [
+     2379623,
+     5300479
+    ],
+    "g6": [
+     "I?`E]Zy~W",
+     "I?bEUZu^w"
+    ]
+   },
+   {
+    "indices": [
+     2379657,
+     5300634
+    ],
+    "g6": [
+     "I?`E]Z}~W",
+     "I?bEUZ}^w"
+    ]
+   },
+   {
+    "indices": [
+     2550200,
+     5121979
+    ],
+    "g6": [
+     "I?`FeZM{o",
+     "I?bBeVM{o"
+    ]
+   },
+   {
+    "indices": [
+     3865648,
+     6666477
+    ],
+    "g6": [
+     "I?`eczk]g",
+     "I?qa`^[{g"
+    ]
+   },
+   {
+    "indices": [
+     6314590,
+     8835806
+    ],
+    "g6": [
+     "I?ouTb{\\w",
+     "ICQdbR\\^g"
+    ]
+   }
+  ],
+  "stage1_seconds": 2054.8815729618073,
+  "stage2_seconds": 499.16173791885376
+ },
+ "tie": {
+  "distinct_length_summaries_float": 11712932,
+  "graphs_in_shared_buckets": 7128,
+  "exact_length_summary_collision_classes": 3489,
+  "exact_pairs_equal_in_length_and_position": 3818,
+  "full_lift_length_to_position_witness_pairs": 0,
+  "witnesses": [],
+  "stage1_seconds": 326.6522092819214,
+  "stage2_seconds": 67.51902103424072
+ }
+}

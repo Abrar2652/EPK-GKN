@@ -1,0 +1,56 @@
+{
+ "catalogue": "graph9c.g6",
+ "graphs": 261080,
+ "all": {
+  "distinct": {
+   "raw": 14965,
+   "raw+degree_multiset": 58417,
+   "degree_length": 180023,
+   "degree_position": 206207,
+   "raw+global_mean_full": 249456,
+   "full_length": 260696,
+   "full_position": 260696
+  },
+  "colliding_pairs": {
+   "raw": 46825847,
+   "raw+degree_multiset": 5822013,
+   "degree_length": 406302,
+   "degree_position": 172735,
+   "raw+global_mean_full": 14071,
+   "full_length": 399,
+   "full_position": 399
+  },
+  "degree_only_length_to_position_witness_pairs": 233567,
+  "full_lift_global_to_length_witness_pairs": 13672,
+  "full_lift_length_to_position_witness_pairs": 0,
+  "full_position_colliding_pairs": 399,
+  "verified_witnesses": [],
+  "seconds": 1986.0469722747803
+ },
+ "tie": {
+  "distinct": {
+   "raw": 959,
+   "raw+degree_multiset": 13086,
+   "degree_length": 199104,
+   "degree_position": 201339,
+   "raw+global_mean_full": 246178,
+   "full_length": 260989,
+   "full_position": 260989
+  },
+  "colliding_pairs": {
+   "raw": 888982270,
+   "raw+degree_multiset": 32796593,
+   "degree_length": 224086,
+   "degree_position": 221187,
+   "raw+global_mean_full": 17768,
+   "full_length": 95,
+   "full_position": 95
+  },
+  "degree_only_length_to_position_witness_pairs": 2899,
+  "full_lift_global_to_length_witness_pairs": 17673,
+  "full_lift_length_to_position_witness_pairs": 0,
+  "full_position_colliding_pairs": 95,
+  "verified_witnesses": [],
+  "seconds": 293.06497287750244
+ }
+}

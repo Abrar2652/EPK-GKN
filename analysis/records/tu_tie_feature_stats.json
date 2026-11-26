@@ -1,0 +1,132 @@
+{
+ "MUTAG": {
+  "tied_pair_fraction": 0.1487979143857956,
+  "graphs_with_tie": 0.9893617033958435,
+  "graphs": 188,
+  "support_max_length": 5,
+  "config_cutoff": 5,
+  "build_wall_seconds": 1.3979787579737604,
+  "sum_seconds_representative": 25.68409538269043,
+  "sum_seconds_tie_averaged": 0.4884919822216034
+ },
+ "PTC_MR": {
+  "tied_pair_fraction": 0.2868567705154419,
+  "graphs_with_tie": 0.6860465407371521,
+  "graphs": 344,
+  "support_max_length": 30,
+  "config_cutoff": 30,
+  "build_wall_seconds": 1.569900639995467,
+  "sum_seconds_representative": 24.708417892456055,
+  "sum_seconds_tie_averaged": 1.6906131505966187
+ },
+ "BZR": {
+  "tied_pair_fraction": 0.17964844405651093,
+  "graphs_with_tie": 1.0,
+  "graphs": 405,
+  "support_max_length": 13,
+  "config_cutoff": 13,
+  "build_wall_seconds": 1.7794713350012898,
+  "sum_seconds_representative": 30.25621223449707,
+  "sum_seconds_tie_averaged": 3.234292507171631
+ },
+ "ENZYMES": {
+  "tied_pair_fraction": 0.5643879771232605,
+  "graphs_with_tie": 0.9900000095367432,
+  "graphs": 600,
+  "support_max_length": 10,
+  "config_cutoff": 10,
+  "build_wall_seconds": 2.222563599003479,
+  "sum_seconds_representative": 41.07490539550781,
+  "sum_seconds_tie_averaged": 3.19150447845459
+ },
+ "IMDB-BINARY": {
+  "tied_pair_fraction": 0.15847286581993103,
+  "graphs_with_tie": 0.47200000286102295,
+  "graphs": 1000,
+  "support_max_length": 3,
+  "config_cutoff": 20,
+  "build_wall_seconds": 7.93073998199543,
+  "sum_seconds_representative": 39.841575622558594,
+  "sum_seconds_tie_averaged": 4.136183261871338
+ },
+ "IMDB-MULTI": {
+  "tied_pair_fraction": 0.1428438127040863,
+  "graphs_with_tie": 0.2266666740179062,
+  "graphs": 1500,
+  "support_max_length": 3,
+  "config_cutoff": 20,
+  "build_wall_seconds": 8.611360164999496,
+  "sum_seconds_representative": 30.45625114440918,
+  "sum_seconds_tie_averaged": 5.394359111785889
+ },
+ "PROTEINS": {
+  "tied_pair_fraction": 0.6810956597328186,
+  "graphs_with_tie": 0.9838274717330933,
+  "graphs": 1113,
+  "support_max_length": 58,
+  "config_cutoff": 58,
+  "build_wall_seconds": 16.902831852028612,
+  "sum_seconds_representative": 71.11145782470703,
+  "sum_seconds_tie_averaged": 48.47989273071289
+ },
+ "NCI1": {
+  "tied_pair_fraction": 0.2773177921772003,
+  "graphs_with_tie": 0.950851559638977,
+  "graphs": 4110,
+  "support_max_length": 38,
+  "config_cutoff": 38,
+  "build_wall_seconds": 24.233599697006866,
+  "sum_seconds_representative": 94.02281188964844,
+  "sum_seconds_tie_averaged": 67.68150329589844
+ },
+ "REDDIT-MULTI-5K": {
+  "tied_pair_fraction": 0.34494951367378235,
+  "graphs_with_tie": 0.9689937829971313,
+  "graphs": 4999,
+  "support_max_length": 20,
+  "config_cutoff": 20,
+  "build_wall_seconds": 761.563920479035,
+  "sum_seconds_representative": 13168.6875,
+  "sum_seconds_tie_averaged": 12252.634765625
+ },
+ "COLLAB": {
+  "tied_pair_fraction": 0.33048123121261597,
+  "graphs_with_tie": 0.8443999886512756,
+  "graphs": 5000,
+  "support_max_length": 3,
+  "config_cutoff": 20,
+  "build_wall_seconds": 102.95999715296784,
+  "sum_seconds_representative": 175.46588134765625,
+  "sum_seconds_tie_averaged": 97.89236450195312
+ },
+ "DD": {
+  "tied_pair_fraction": 0.8885464668273926,
+  "graphs_with_tie": 1.0,
+  "graphs": 1178,
+  "support_max_length": 68,
+  "config_cutoff": 68,
+  "build_wall_seconds": 4085.9044544220087,
+  "sum_seconds_representative": 2626.8837890625,
+  "sum_seconds_tie_averaged": 8095.1162109375
+ },
+ "REDDIT-BINARY": {
+  "tied_pair_fraction": 0.21649429202079773,
+  "graphs_with_tie": 0.9390000104904175,
+  "graphs": 2000,
+  "support_max_length": 20,
+  "config_cutoff": 20,
+  "build_wall_seconds": 264.3222315849853,
+  "sum_seconds_representative": 4604.72314453125,
+  "sum_seconds_tie_averaged": 4262.71337890625
+ },
+ "ZINC": {
+  "tied_pair_fraction": 0.13887649774551392,
+  "graphs_with_tie": 0.9388333559036255,
+  "graphs": 12000,
+  "support_max_length": 8,
+  "config_cutoff": 8,
+  "build_wall_seconds": 28.62453640199965,
+  "sum_seconds_representative": 142.96273803710938,
+  "sum_seconds_tie_averaged": 77.76116943359375
+ }
+}

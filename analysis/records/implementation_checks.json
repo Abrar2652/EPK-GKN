@@ -1,0 +1,50 @@
+{
+ "REDDIT-BINARY": {
+  "raw_max_abs_diff_vs_campaign_vectors": 1.817941665649414e-06,
+  "full_pos_max_abs_diff_vs_campaign_vectors": 6.556510925292969e-07,
+  "meanrep_equals_lensum_over_r_max_abs": 0.25,
+  "fixed_permutation_max_abs_output_diff": 1.9073486328125e-06,
+  "restored_test_prediction_max_abs_diff": 3.814697265625e-06,
+  "stored_val_metric_minus_recomputed": 0.0,
+  "same_gpu_repeat": {
+   "test_metric": [
+    0.905,
+    0.905
+   ],
+   "best_epoch": [
+    23,
+    23
+   ],
+   "first_epoch_loss": [
+    0.7126942577921314,
+    0.7126942577921314
+   ],
+   "identical": true,
+   "stored_record_test_metric": 0.905
+  }
+ },
+ "ZINC": {
+  "raw_max_abs_diff_vs_campaign_vectors": 2.9802322387695312e-08,
+  "full_pos_max_abs_diff_vs_campaign_vectors": 4.470348358154297e-08,
+  "meanrep_equals_lensum_over_r_max_abs": 1.52587890625e-05,
+  "fixed_permutation_max_abs_output_diff": 6.496906280517578e-06,
+  "restored_test_prediction_max_abs_diff": 8.225440979003906e-06,
+  "stored_val_metric_minus_recomputed": 0.0,
+  "same_gpu_repeat": {
+   "test_metric": [
+    0.40547505021095276,
+    0.40547505021095276
+   ],
+   "best_epoch": [
+    73,
+    73
+   ],
+   "first_epoch_loss": [
+    1.0021070071220397,
+    1.0021070071220397
+   ],
+   "identical": true,
+   "stored_record_test_metric": 0.40547505021095276
+  }
+ }
+}

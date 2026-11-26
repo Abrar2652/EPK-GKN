@@ -1,0 +1,32 @@
+suite: feature_degradation
+description: Controlled test of the feature-poor-regime hypothesis, not a domain-label proxy.
+datasets: [BZR, MUTAG, ENZYMES, PROTEINS]
+folds: 10
+seeds: [0]
+jobs:
+  - name: HSP-under-degradation
+    kind: kernel
+    feature: {placement: raw, k: 0, structural: [], cutoff: 10, normalize_graph: true, evidence_mode: mask}
+    sweep: {evidence_keep_prob: [1.0, 0.75, 0.5, 0.25, 0.0]}
+    grid: &dg {lr: [0.001, 0.003], weight_decay: [0.0001], dropout: [0.2], total_hidden: [400], epochs: [300], patience: [50], batch_size: [128], norm: [batch_norm]}
+  - name: EPK-under-degradation
+    kind: kernel
+    feature: {placement: inside_path, k: 2, structural: [degree, core, clustering], cutoff: 10, normalize_graph: true, evidence_mode: mask}
+    sweep: {evidence_keep_prob: [1.0, 0.75, 0.5, 0.25, 0.0]}
+    grid: *dg
+  - name: HSP-constant
+    kind: kernel
+    feature: {placement: raw, k: 0, structural: [], cutoff: 10, normalize_graph: true, evidence_mode: constant}
+    grid: *dg
+  - name: EPK-constant
+    kind: kernel
+    feature: {placement: inside_path, k: 2, structural: [degree, core, clustering], cutoff: 10, normalize_graph: true, evidence_mode: constant}
+    grid: *dg
+  - name: HSP-degree
+    kind: kernel
+    feature: {placement: raw, k: 0, structural: [], cutoff: 10, normalize_graph: true, evidence_mode: degree}
+    grid: *dg
+  - name: EPK-degree
+    kind: kernel
+    feature: {placement: inside_path, k: 2, structural: [degree, core, clustering], cutoff: 10, normalize_graph: true, evidence_mode: degree}
+    grid: *dg
